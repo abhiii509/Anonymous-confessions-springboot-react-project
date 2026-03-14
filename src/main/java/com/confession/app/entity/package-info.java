@@ -1,0 +1,1 @@
+package com.confession.app.entity;
